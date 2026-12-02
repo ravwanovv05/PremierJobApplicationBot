@@ -1,0 +1,41 @@
+{
+  "welcome": {
+    "lang_uz": "👋🏻 Premier'ga xush kelibsiz!",
+    "lang_ru": "👋🏻 Добро пожаловать в Premier!!"
+  },
+  "menu_instruction": {
+    "lang_uz": "Kerakli bölimni tanlang!",
+    "lang_ru": "Выберите нужный раздел!"
+  },
+  "vacancies": {
+    "lang_uz": "📋 Vakansiyalar",
+    "lang_ru": "📋 Вакансии"
+  },
+  "my_applications": {
+    "lang_uz": "📁 Mening arizalarim",
+    "lang_ru": "📁 Мои заявки"
+  },
+  "settings": {
+    "lang_uz": "⚙️ Sozlamalar",
+    "lang_ru": "⚙️ Настройки"
+  },
+  "change_language": {
+    "lang_uz": "🔄 Tilni o‘zgartirish",
+    "lang_ru": "🔄 Изменить язык"
+  },
+  "choose_language": {
+    "lang_uz": ""
+  },
+  "inform_changing_lang": {
+    "lang_uz": "Til muvaffaqiyatli o'zgartirildi!",
+    "lang_ru": "Язык успешно изменён!"
+  },
+  "support": {
+    "lang_uz": "👨🏻‍💼 Qo'llab quvvatlash",
+    "lang_ru": "👨🏻‍💼 Поддержка"
+  },
+  "home": {
+    "lang_uz": "🏠 Bosh sahifa",
+    "lang_ru": "🏠 Главная"
+  }
+}
