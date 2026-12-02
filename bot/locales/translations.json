@@ -24,9 +24,6 @@
     "lang_uz": "🌐 Tilni o‘zgartirish",
     "lang_ru": "🌐 Изменить язык"
   },
-  "choose_language": {
-    "lang_uz": ""
-  },
   "inform_changing_lang": {
     "lang_uz": "Til muvaffaqiyatli o'zgartirildi!",
     "lang_ru": "Язык успешно изменён!"

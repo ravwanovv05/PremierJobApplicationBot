@@ -22,14 +22,6 @@ def googleformbt(): # noqa
     ]
     return InlineKeyboardMarkup(inline_keyboard=button)
 
-def view_vacancies_bt():
-    buttons = [
-        [
-            InlineKeyboardButton(text='Vacancies', switch_inline_query_current_chat='#vacancies')
-        ]
-    ]
-    return InlineKeyboardMarkup(inline_keyboard=buttons)
-
 def menu(language):
     my_applications = get_translation(language, 'my_applications')
     settings = get_translation(language, 'settings')
