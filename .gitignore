@@ -19,3 +19,4 @@ service_account.json
 
 # OS
 .DS_Store
+ServiceAccount.json
