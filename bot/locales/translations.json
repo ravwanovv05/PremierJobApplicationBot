@@ -1,7 +1,8 @@
 {
   "welcome": {
-    "lang_uz": "👋🏻 Premier'ga xush kelibsiz!",
-    "lang_ru": "👋🏻 Добро пожаловать в Premier!!"
+    "lang_uz": "👋🏻 Premier'ga xush kelibsiz!\n\nBo‘limni tanlang 👇🏻",
+
+    "lang_ru": "👋🏻 Добро пожаловать в Premier!\n\nВыберите раздел 👇🏻"
   },
   "menu_instruction": {
     "lang_uz": "Kerakli bölimni tanlang!",
@@ -20,8 +21,8 @@
     "lang_ru": "⚙️ Настройки"
   },
   "change_language": {
-    "lang_uz": "🔄 Tilni o‘zgartirish",
-    "lang_ru": "🔄 Изменить язык"
+    "lang_uz": "🌐 Tilni o‘zgartirish",
+    "lang_ru": "🌐 Изменить язык"
   },
   "choose_language": {
     "lang_uz": ""
@@ -30,12 +31,20 @@
     "lang_uz": "Til muvaffaqiyatli o'zgartirildi!",
     "lang_ru": "Язык успешно изменён!"
   },
+  "loading": {
+    "lang_uz": "⏳ Til o‘zgartirilmoqda...",
+    "lang_ru": "⏳ Изменение языка..."
+  },
   "support": {
     "lang_uz": "👨🏻‍💼 Qo'llab quvvatlash",
     "lang_ru": "👨🏻‍💼 Поддержка"
   },
   "home": {
-    "lang_uz": "🏠 Bosh sahifa",
-    "lang_ru": "🏠 Главная"
+    "lang_uz": "🏠 Bosh sahifa\n\nKerakli bo‘limni tanlang:\u2003\u2003\u2003",
+    "lang_ru": "🏠 Главная\n\nВыберите нужный раздел:\u2003\u2003\u2003"
+  },
+  "settings_menu": {
+    "lang_uz": "⚙️ Sozlamalar\n\nKerakli sozlamani tanlang:\u2003\u2003",
+    "lang_ru": "⚙️ Настройки\n\nВыберите нужный параметр:\u2003\u2003"
   }
 }

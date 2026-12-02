@@ -10,7 +10,6 @@ from bot.buttons.inline import menu
 router = Router()
 
 @router.message(Command('start'))
-@router.message(lambda message: message.text in ("🏠 Bosh sahifa","🏠 На главную"))
 async def start(message: types.Message):
     user_id = str(message.from_user.id) # noqa
     file_path = 'database/users.json'
@@ -20,7 +19,7 @@ async def start(message: types.Message):
 
     if users.get(user_id):
         language = users.get(user_id)['language']
-        text = get_translation(language=language, key='home')
+        text = get_translation(language=language, key='welcome')
         await message.delete()
         await message.answer(text, reply_markup=menu(language))
     else:

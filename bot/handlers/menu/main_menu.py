@@ -11,7 +11,7 @@ async def mainmenuhn(callback: types.CallbackQuery, bot: Bot): # noqa
     user = callback.from_user
     save_user(user.id, lang)
     await callback.message.delete() # noqa
-    await bot.send_message(user.id, text=get_translation(lang, 'menu_instruction'), reply_markup=menubtn(lang))
+    await bot.send_message(user.id, text=get_translation(lang, 'home'), reply_markup=menubtn(lang))
 
 
 

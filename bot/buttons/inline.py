@@ -52,6 +52,9 @@ def settings_menu(language):
         [
             InlineKeyboardButton(text=change_lang, callback_data='change_language'),
             InlineKeyboardButton(text=support, callback_data='support'),
+        ],
+        [
+            InlineKeyboardButton(text='↩️', callback_data='main_menu'),
         ]
     ]
     return InlineKeyboardMarkup(inline_keyboard=buttons)
