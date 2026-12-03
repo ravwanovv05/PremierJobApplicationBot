@@ -5,11 +5,10 @@ from database.GoogleSheets import get_data_from_worksheet
 
 router = Router()
 
-vacancies = get_data_from_worksheet('Vacancies')
-
 
 @router.inline_query(lambda inline_query: inline_query.query.lower().startswith('#vacancies'))
 async def vacancy_inline_query(inline_query: InlineQuery):
+    vacancies = get_data_from_worksheet('Vacancies')
     query = inline_query.query
     user_id = str(inline_query.from_user.id)
     user_lang = get_user_language(user_id)
