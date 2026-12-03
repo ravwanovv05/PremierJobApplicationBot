@@ -1,5 +1,4 @@
-from aiogram import Router, types, F
-from aiogram.enums import passport_element_error_type
+from aiogram import Router
 from aiogram.types import InlineQuery, InlineQueryResultArticle, InputTextMessageContent
 from database.users import get_user_language
 from database.GoogleSheets import get_data_from_worksheet
@@ -15,7 +14,6 @@ async def vacancy_inline_query(inline_query: InlineQuery):
     user_id = str(inline_query.from_user.id)
     user_lang = get_user_language(user_id)
     results = []
-    print(user_lang)
 
     if query == '#vacancies':
         for vacancy in vacancies:
