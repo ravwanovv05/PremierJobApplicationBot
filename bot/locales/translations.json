@@ -1,8 +1,7 @@
 {
   "welcome": {
-    "lang_uz": "👋🏻 Premier'ga xush kelibsiz!\n\nBo‘limni tanlang 👇🏻",
-
-    "lang_ru": "👋🏻 Добро пожаловать в Premier!\n\nВыберите раздел 👇🏻"
+    "lang_uz": "👋🏻 Premier'ga xush kelibsiz!\n\nBo‘limni tanlang 👇🏻\u2800\u2800\u2800",
+    "lang_ru": "👋🏻 Добро пожаловать в Premier!\n\nВыберите раздел 👇🏻\u2800\u2800\u2800"
   },
   "menu_instruction": {
     "lang_uz": "Kerakli bölimni tanlang!",
@@ -37,11 +36,19 @@
     "lang_ru": "👨🏻‍💼 Поддержка"
   },
   "home": {
-    "lang_uz": "🏠 Bosh sahifa\n\nKerakli bo‘limni tanlang:\u2003\u2003\u2003",
-    "lang_ru": "🏠 Главная\n\nВыберите нужный раздел:\u2003\u2003\u2003"
+    "lang_uz": "🏠 Bosh sahifa\n\nKerakli bo‘limni tanlang:\u2800\u2800\u2800",
+    "lang_ru": "🏠 Главная\n\nВыберите нужный раздел:\u2800\u2800\u2800"
   },
   "settings_menu": {
-    "lang_uz": "⚙️ Sozlamalar\n\nKerakli sozlamani tanlang:\u2003\u2003",
-    "lang_ru": "⚙️ Настройки\n\nВыберите нужный параметр:\u2003\u2003"
+    "lang_uz": "⚙️ Sozlamalar\n\nKerakli sozlamani tanlang:\u2800\u2800\u2800",
+    "lang_ru": "⚙️ Настройки\n\nВыберите нужный параметр:\u2800\u2800\u2800"
+  },
+  "description": {
+    "lang_uz": "Tavsif",
+    "lang_ru": "Описание"
+  },
+  "requirements": {
+    "lang_uz": "Talablar",
+    "lang_ru": "Требования"
   }
 }

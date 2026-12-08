@@ -6,12 +6,11 @@ from bot.buttons.reply import menubtn
 router = Router()
 
 @router.callback_query(lambda callback: callback.data.startswith('choose_'))
-async def mainmenuhn(callback: types.CallbackQuery, bot: Bot): # noqa
+async def mainmenu(callback: types.CallbackQuery, bot: Bot): # noqa
     lang = callback.data.replace('choose_', '') # noqa
     user = callback.from_user
     save_user(user.id, lang)
-    await callback.message.delete() # noqa
-    await bot.send_message(user.id, text=get_translation(lang, 'home'), reply_markup=menubtn(lang))
+    await callback.message.edit_text(get_translation(lang, 'home'), reply_markup=menubtn(lang))
 
 
 

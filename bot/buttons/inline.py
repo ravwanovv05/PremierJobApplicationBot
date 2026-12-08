@@ -11,7 +11,7 @@ def choose_language(type: str = 'choose'): # noqa
     ]
     return InlineKeyboardMarkup(inline_keyboard=buttons)
 
-def googleformbt(): # noqa
+def googleform(): # noqa
     button = [
         [
             InlineKeyboardButton(

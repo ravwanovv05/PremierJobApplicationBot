@@ -1,4 +1,5 @@
 import json
+from bot.locales.messages import messages
 
 def get_translation(language: str, key: str):
     file_path = f'bot/locales/translations.json'
