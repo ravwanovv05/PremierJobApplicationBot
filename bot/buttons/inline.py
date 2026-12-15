@@ -16,7 +16,7 @@ def googleform(): # noqa
         [
             InlineKeyboardButton(
                 text='GoogleForm',
-                web_app=WebAppInfo(url='https://forms.gle/ZNWz5DBq29sieNDL8')
+                web_app=WebAppInfo(url='https://docs.google.com/forms/d/e/1FAIpQLSexNpRiX-nt4zPGmK5D0HdiM3EGGF21DdWSn89h8q6C3rJsFw/viewform?usp=header')
             )
         ]
     ]

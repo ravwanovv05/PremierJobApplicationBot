@@ -1,3 +1,3 @@
-from database.GoogleSheets import worksheet
+from database.googleSheets import worksheet
 
 print(worksheet.get_all_values())

@@ -1,12 +1,10 @@
 from aiogram import Router, types
 from aiogram.types import InlineQuery, InlineQueryResultArticle, InputTextMessageContent, InlineKeyboardMarkup
 from html import escape
-
 from aiogram.utils.web_app import parse_webapp_init_data
-
 from database.users import get_user_language
 from utils.translator import get_translation
-from database.GoogleSheets import get_data_from_worksheet
+from database.googleSheets import get_data_from_worksheet
 from bot.buttons import inline
 
 
