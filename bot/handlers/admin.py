@@ -12,7 +12,9 @@ router = Router()
 
 @router.message(Command('generate'))
 async def generateQuestionnaires(message: types.Message): # noqa
-    if str(message.from_user.id) == os.getenv('adminID'):
+    user_id = message.from_user.id
+    admins = list(map(int, os.getenv("ADMINS").split(",")))
+    if user_id in admins:
         status_message = await message.answer(
             "⏳ Generating candidate questionnaires...\n"
             "Please wait."
